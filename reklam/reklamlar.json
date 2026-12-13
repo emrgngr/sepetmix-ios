@@ -1,0 +1,42 @@
+{
+  "surum": 2,
+  "guncelleme": "2026-12-13T22:22:38.402Z",
+  "alanlar": {
+    "acilis": {
+      "gosterim": "slider",
+      "efekt": "kaydirma",
+      "sure": 4
+    },
+    "ust": {
+      "gosterim": "slider",
+      "efekt": "kaydirma",
+      "sure": 4
+    },
+    "alt": {
+      "gosterim": "slider",
+      "efekt": "kaydirma",
+      "sure": 4
+    },
+    "vitrin": {
+      "gosterim": "slider",
+      "efekt": "kaydirma",
+      "sure": 4
+    },
+    "hesap": {
+      "gosterim": "slider",
+      "efekt": "kaydirma",
+      "sure": 4
+    }
+  },
+  "davet": {
+    "aktif": false,
+    "siklik": 3,
+    "whatsapp": "",
+    "eposta": ""
+  },
+  "sunucu": {
+    "proje": "sepetmix-reklam",
+    "anahtar": ""
+  },
+  "reklamlar": []
+}
