@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-12-13T22:22:38.402Z",
+  "guncelleme": "2026-12-13T22:28:35.569Z",
   "alanlar": {
     "acilis": {
       "gosterim": "slider",
@@ -13,12 +13,12 @@
       "sure": 4
     },
     "alt": {
-      "gosterim": "slider",
+      "gosterim": "sabit",
       "efekt": "kaydirma",
       "sure": 4
     },
     "vitrin": {
-      "gosterim": "slider",
+      "gosterim": "sabit",
       "efekt": "kaydirma",
       "sure": 4
     },
@@ -35,8 +35,45 @@
     "eposta": ""
   },
   "sunucu": {
-    "proje": "sepetmix-reklam",
+    "proje": "",
     "anahtar": ""
   },
-  "reklamlar": []
+  "reklamlar": [
+    {
+      "id": "rmxmexz0o",
+      "ad": "",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxmexz0o_mxmf0nir.jpeg",
+      "baglanti": "https://play.google.com/store/apps1/details?id=co.median.android.yeexkkp",
+      "alan": "alt",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxmewjnu",
+      "ad": "",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxmewjnu_mxmf0p95.png",
+      "baglanti": "https://www.neticeoptik.com",
+      "alan": "acilis",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxmeudc8",
+      "ad": "",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxmeudc8_mxmf0rb5.png",
+      "baglanti": "https://www.neticeoptik.com",
+      "alan": "vitrin",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    }
+  ]
 }
