@@ -1,31 +1,54 @@
 {
   "surum": 2,
-  "guncelleme": "2026-12-13T22:28:35.569Z",
+  "guncelleme": "2026-12-14T15:43:39.240Z",
   "alanlar": {
     "acilis": {
       "gosterim": "slider",
       "efekt": "kaydirma",
-      "sure": 4
+      "sure": 4,
+      "tekrar": 8
     },
     "ust": {
       "gosterim": "slider",
       "efekt": "kaydirma",
-      "sure": 4
+      "sure": 4,
+      "tekrar": 8
     },
     "alt": {
       "gosterim": "sabit",
       "efekt": "kaydirma",
-      "sure": 4
+      "sure": 4,
+      "tekrar": 8
     },
     "vitrin": {
       "gosterim": "sabit",
       "efekt": "kaydirma",
-      "sure": 4
+      "sure": 4,
+      "tekrar": 8
     },
     "hesap": {
       "gosterim": "slider",
       "efekt": "kaydirma",
-      "sure": 4
+      "sure": 4,
+      "tekrar": 8
+    },
+    "ana_ici": {
+      "gosterim": "slider",
+      "efekt": "kaydirma",
+      "sure": 4,
+      "tekrar": 8
+    },
+    "liste_arasi": {
+      "gosterim": "slider",
+      "efekt": "kaydirma",
+      "sure": 4,
+      "tekrar": 8
+    },
+    "urun_ici": {
+      "gosterim": "slider",
+      "efekt": "kaydirma",
+      "sure": 4,
+      "tekrar": 8
     }
   },
   "davet": {
@@ -38,7 +61,26 @@
     "proje": "",
     "anahtar": ""
   },
+  "yeniSurum": {
+    "ios": "",
+    "android": "",
+    "iosHedef": "appstore",
+    "zorunlu": false,
+    "mesaj": ""
+  },
   "reklamlar": [
+    {
+      "id": "rmxnfnadw",
+      "ad": "",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxnfnadw_mxnfzt67.mp4",
+      "baglanti": "https://www.neticeoptik.com",
+      "alan": "acilis",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
     {
       "id": "rmxmexz0o",
       "ad": "",
