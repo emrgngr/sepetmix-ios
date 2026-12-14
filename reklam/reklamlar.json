@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-12-14T15:43:39.240Z",
+  "guncelleme": "2026-12-14T17:18:14.733Z",
   "alanlar": {
     "acilis": {
       "gosterim": "slider",
@@ -70,11 +70,11 @@
   },
   "reklamlar": [
     {
-      "id": "rmxnfnadw",
+      "id": "rmxnjbcbu",
       "ad": "",
-      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxnfnadw_mxnfzt67.mp4",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxnjbcbu_mxnjdfoc.mp4",
       "baglanti": "https://www.neticeoptik.com",
-      "alan": "acilis",
+      "alan": "ust",
       "sayfalar": [
         "hepsi"
       ],
