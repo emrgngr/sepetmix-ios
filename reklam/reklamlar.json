@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-12-15T17:08:19.527Z",
+  "guncelleme": "2026-12-15T17:12:51.700Z",
   "alanlar": {
     "acilis": {
       "gosterim": "slider",
@@ -117,19 +117,7 @@
         "hepsi"
       ],
       "aktif": true,
-      "siklik": "gunde_bir"
-    },
-    {
-      "id": "rmxmeudc8",
-      "ad": "",
-      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxmeudc8_mxmf0rb5.png",
-      "baglanti": "https://www.neticeoptik.com",
-      "alan": "vitrin",
-      "sayfalar": [
-        "hepsi"
-      ],
-      "aktif": true,
-      "siklik": "gunde_bir"
+      "siklik": "her_acilis"
     }
   ]
 }
