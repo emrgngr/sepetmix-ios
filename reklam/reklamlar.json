@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-12-15T06:46:52.680Z",
+  "guncelleme": "2026-12-15T17:08:19.527Z",
   "alanlar": {
     "acilis": {
       "gosterim": "slider",
@@ -70,10 +70,24 @@
   },
   "reklamlar": [
     {
+      "id": "rmxoydcpv",
+      "ad": "",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxoydcpv_mxoyg6ly.mp4",
+      "baglanti": "https://play.google.com/store/apps/details?id=co.median.android.yeexkkp",
+      "oran": "1:1",
+      "alan": "vitrin",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
       "id": "rmxnjnpoz",
       "ad": "",
       "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxnjnpoz_mxnjppzg.mp4",
       "baglanti": "https://www.neticeoptik.com",
+      "oran": "16:9",
       "alan": "ana_ici",
       "sayfalar": [
         "hepsi"
@@ -96,7 +110,7 @@
     {
       "id": "rmxmewjnu",
       "ad": "",
-      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxmewjnu_mxmf0p95.png",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxmewjnu_mxoygfju.mp4",
       "baglanti": "https://www.neticeoptik.com",
       "alan": "acilis",
       "sayfalar": [
