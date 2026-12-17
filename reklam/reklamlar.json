@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-12-15T20:25:24.049Z",
+  "guncelleme": "2026-12-17T10:59:49.193Z",
   "alanlar": {
     "acilis": {
       "gosterim": "slider",
@@ -45,7 +45,7 @@
       "tekrar": 8
     },
     "urun_ici": {
-      "gosterim": "slider",
+      "gosterim": "sabit",
       "efekt": "kaydirma",
       "sure": 4,
       "tekrar": 8
@@ -69,6 +69,50 @@
     "mesaj": "Yeni sürüm hazır! Video reklamlar artık ekrana tam uyumlu, ses açma kapama ve hata düzeltmeleri sizi bekliyor. Hemen güncelleyin."
   },
   "reklamlar": [
+    {
+      "id": "rmxrg0tfo",
+      "ad": "",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxrg0tfo_mxrg4m5z.png",
+      "baglanti": "",
+      "ekler": [
+        {
+          "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxrg0tfoE1_mxrg4utm.png",
+          "baglanti": "https://www.neticeoptik.com"
+        },
+        {
+          "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxrg0tfoE2_mxrg52rt.png",
+          "baglanti": "https://www.neticeoptik.com"
+        },
+        {
+          "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxrg0tfoE3_mxrg5uf9.png",
+          "baglanti": "https://www.neticeoptik.com"
+        },
+        {
+          "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxrg0tfoE4_mxrg6535.png",
+          "baglanti": "https://www.neticeoptik.com"
+        }
+      ],
+      "oran": "4:5",
+      "alan": "liste_arasi",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxrfz8oq",
+      "ad": "",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxrfz8oq_mxrg68j7.mp4",
+      "baglanti": "https://www.neticeoptik.com",
+      "oran": "16:9",
+      "alan": "urun_ici",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
     {
       "id": "rmxoydcpv",
       "ad": "",
