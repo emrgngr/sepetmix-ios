@@ -1,0 +1,134 @@
+<!-- SepetMix alt bilgi: Diğer sitelerimiz (her sitede en fazla 10 görsel) -->
+<style>
+.smx-ds{--smx-orange:#FF5800;background:#1C1C1C;color:#fff;font-family:inherit;padding:32px 16px 36px;box-sizing:border-box}
+.smx-ds *,.smx-ds *::before,.smx-ds *::after{box-sizing:border-box}
+.smx-ds-title{max-width:1200px;margin:0 auto 18px;display:flex;align-items:center;gap:16px;font-size:13px;font-weight:700;letter-spacing:.14em;color:#fff}
+.smx-ds-title::after{content:"";flex:1;height:1px;background:rgba(255,255,255,.12)}
+.smx-ds-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.smx-ds-card{--acc:#FF5800;background:#262626;border:1px solid rgba(255,255,255,.10);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s}
+.smx-ds-card:hover{border-color:var(--acc)}
+.smx-ds-cook{--acc:#E8247C}
+.smx-ds-netice{--acc:#1FD1A0}
+.smx-ds-slider{position:relative;background:#111}
+.smx-ds-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-ms-overflow-style:none;outline:none}
+.smx-ds-track::-webkit-scrollbar{display:none}
+.smx-ds-slide{flex:0 0 100%;scroll-snap-align:start;display:block;aspect-ratio:5/1}
+.smx-ds-slide img{display:block;width:100%;height:100%;object-fit:cover;border:0}
+.smx-ds-arrow{position:absolute;top:50%;transform:translateY(-50%);width:32px;height:32px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:22px;line-height:30px;text-align:center;cursor:pointer;opacity:0;transition:opacity .2s;padding:0}
+.smx-ds-prev{left:8px}.smx-ds-next{right:8px}
+.smx-ds-slider:hover .smx-ds-arrow,.smx-ds-arrow:focus-visible{opacity:1}
+.smx-ds-dots{display:flex;justify-content:center;gap:6px;padding:10px 0 0;position:absolute;left:0;right:0;bottom:-20px}
+.smx-ds-dots button{width:7px;height:7px;border-radius:4px;border:0;padding:0;background:rgba(255,255,255,.28);cursor:pointer;transition:width .2s,background .2s}
+.smx-ds-dots button[aria-current="true"]{width:20px;background:var(--acc)}
+.smx-ds-body{padding:30px 22px 22px;display:flex;flex-direction:column;flex:1}
+.smx-ds-head{display:flex;align-items:center;gap:12px}
+.smx-ds-logo{width:48px;height:48px;border-radius:12px;object-fit:cover;flex:none;background:#fff}
+.smx-ds-name{font-size:20px;font-weight:700;line-height:1.2}
+.smx-ds-url{color:var(--acc)!important;font-size:14px;font-weight:600;text-decoration:none}
+.smx-ds-desc{margin:14px 0 10px;font-size:14px;line-height:1.55;color:rgba(255,255,255,.75)}
+.smx-ds-list{list-style:none;margin:0 0 18px;padding:0;font-size:14px;font-weight:600}
+.smx-ds-list li{position:relative;padding-left:24px;margin:6px 0}
+.smx-ds-list li::before{content:"✓";position:absolute;left:0;top:1px;width:16px;height:16px;border-radius:50%;background:var(--acc);color:#111;font-size:10px;font-weight:800;line-height:16px;text-align:center}
+.smx-ds-btn{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:9px 18px;border-radius:999px;border:1.5px solid var(--acc);color:#fff!important;font-size:14px;font-weight:700;text-decoration:none;transition:background .2s,color .2s}
+.smx-ds-btn:hover{background:var(--acc);color:#111!important}
+@media (max-width:900px){.smx-ds-grid{grid-template-columns:1fr}}
+@media (max-width:600px){.smx-ds{padding:24px 12px 28px}.smx-ds-body{padding:28px 16px 18px}.smx-ds-arrow{opacity:1;width:28px;height:28px;font-size:18px;line-height:26px}}
+@media (prefers-reduced-motion:reduce){.smx-ds-track{scroll-behavior:auto}}
+</style>
+<section class="smx-ds" aria-label="Diğer sitelerimiz">
+  <div class="smx-ds-title">DİĞER SİTELERİMİZ</div>
+  <div class="smx-ds-grid">
+    <article class="smx-ds-card smx-ds-cook">
+      <div class="smx-ds-slider" data-smx-slider>
+        <div class="smx-ds-track" tabindex="0" aria-label="Çook Tatlı Hayat tanıtım görselleri">
+        <a class="smx-ds-slide" href="https://www.cooktatlihayat.com/" target="_blank" rel="noopener" aria-label="Çook Tatlı Hayat: Akıllı Yaşam Merkezi"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/cooktatlihayat-01.webp" alt="Çook Tatlı Hayat – Akıllı Yaşam Merkezi" width="1200" height="240" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.cooktatlihayat.com/" target="_blank" rel="noopener" aria-label="Çook Tatlı Hayat: Anlık Borsa"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/cooktatlihayat-02.webp" alt="Çook Tatlı Hayat – Anlık Borsa" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.cooktatlihayat.com/" target="_blank" rel="noopener" aria-label="Çook Tatlı Hayat: Bütçe Takibi"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/cooktatlihayat-03.webp" alt="Çook Tatlı Hayat – Bütçe Takibi" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.cooktatlihayat.com/" target="_blank" rel="noopener" aria-label="Çook Tatlı Hayat: Döviz ve Altın Çevirici"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/cooktatlihayat-04.webp" alt="Çook Tatlı Hayat – Döviz ve Altın Çevirici" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.cooktatlihayat.com/" target="_blank" rel="noopener" aria-label="Çook Tatlı Hayat: Kur'an-ı Kerim"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/cooktatlihayat-05.webp" alt="Çook Tatlı Hayat – Kur'an-ı Kerim" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.cooktatlihayat.com/" target="_blank" rel="noopener" aria-label="Çook Tatlı Hayat: Namaz Vakitleri"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/cooktatlihayat-06.webp" alt="Çook Tatlı Hayat – Namaz Vakitleri" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.cooktatlihayat.com/" target="_blank" rel="noopener" aria-label="Çook Tatlı Hayat: Oyun Merkezi"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/cooktatlihayat-07.webp" alt="Çook Tatlı Hayat – Oyun Merkezi" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.cooktatlihayat.com/" target="_blank" rel="noopener" aria-label="Çook Tatlı Hayat: Ramazan Rehberi"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/cooktatlihayat-08.webp" alt="Çook Tatlı Hayat – Ramazan Rehberi" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.cooktatlihayat.com/" target="_blank" rel="noopener" aria-label="Çook Tatlı Hayat: Yemek Tarifleri"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/cooktatlihayat-09.webp" alt="Çook Tatlı Hayat – Yemek Tarifleri" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.cooktatlihayat.com/" target="_blank" rel="noopener" aria-label="Çook Tatlı Hayat: Sinema"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/cooktatlihayat-10.webp" alt="Çook Tatlı Hayat – Sinema" width="1200" height="240" loading="lazy" decoding="async"></a>
+        </div>
+        <button class="smx-ds-arrow smx-ds-prev" type="button" aria-label="Önceki görsel">&#8249;</button>
+        <button class="smx-ds-arrow smx-ds-next" type="button" aria-label="Sonraki görsel">&#8250;</button>
+        <div class="smx-ds-dots"></div>
+      </div>
+      <div class="smx-ds-body">
+        <div class="smx-ds-head">
+          <img class="smx-ds-logo" src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/logo-cooktatlihayat.png" alt="" width="48" height="48" loading="lazy">
+          <div><div class="smx-ds-name">Çook Tatlı Hayat</div><a class="smx-ds-url" href="https://www.cooktatlihayat.com/" target="_blank" rel="noopener">www.cooktatlihayat.com</a></div>
+        </div>
+        <p class="smx-ds-desc">Haberden namaz vakitlerine, borsadan yemek tariflerine; günlük hayatın ihtiyaç duyduğu her şey tek uygulamada.</p>
+        <ul class="smx-ds-list">
+          <li>Anlık borsa, döviz ve altın takibi</li>
+          <li>Namaz vakitleri, Kur'an-ı Kerim ve Ramazan rehberi</li>
+          <li>Yemek tarifleri, oyun ve sinema</li>
+        </ul>
+        <a class="smx-ds-btn" href="https://www.cooktatlihayat.com/" target="_blank" rel="noopener">Siteyi ziyaret et <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </article>
+    <article class="smx-ds-card smx-ds-netice">
+      <div class="smx-ds-slider" data-smx-slider>
+        <div class="smx-ds-track" tabindex="0" aria-label="Netice tanıtım görselleri">
+        <a class="smx-ds-slide" href="https://www.neticeoptik.com/" target="_blank" rel="noopener" aria-label="Netice: Mobil optik okuma"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/neticeoptik-01.webp" alt="Netice – Mobil optik okuma" width="1200" height="240" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.neticeoptik.com/" target="_blank" rel="noopener" aria-label="Netice: Masaüstünde toplu okuma"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/neticeoptik-02.webp" alt="Netice – Masaüstünde toplu okuma" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.neticeoptik.com/" target="_blank" rel="noopener" aria-label="Netice: Sınavını saniyeler içinde hazırla"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/neticeoptik-03.webp" alt="Netice – Sınavını saniyeler içinde hazırla" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.neticeoptik.com/" target="_blank" rel="noopener" aria-label="Netice: Kendi soru bankanı oluştur"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/neticeoptik-04.webp" alt="Netice – Kendi soru bankanı oluştur" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.neticeoptik.com/" target="_blank" rel="noopener" aria-label="Netice: Yapay zekâ ile soru üret"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/neticeoptik-05.webp" alt="Netice – Yapay zekâ ile soru üret" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.neticeoptik.com/" target="_blank" rel="noopener" aria-label="Netice: Sınav sonuçları anında hazır"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/neticeoptik-06.webp" alt="Netice – Sınav sonuçları anında hazır" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.neticeoptik.com/" target="_blank" rel="noopener" aria-label="Netice: Her öğrenciye özel karne"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/neticeoptik-07.webp" alt="Netice – Her öğrenciye özel karne" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.neticeoptik.com/" target="_blank" rel="noopener" aria-label="Netice: Velilere saniyeler içinde ulaş"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/neticeoptik-08.webp" alt="Netice – Velilere saniyeler içinde ulaş" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.neticeoptik.com/" target="_blank" rel="noopener" aria-label="Netice: Canlı bilgi yarışması"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/neticeoptik-09.webp" alt="Netice – Canlı bilgi yarışması" width="1200" height="240" loading="lazy" decoding="async"></a>
+        <a class="smx-ds-slide" href="https://www.neticeoptik.com/" target="_blank" rel="noopener" aria-label="Netice: Netice'yi ücretsiz keşfet"><img src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/neticeoptik-10.webp" alt="Netice – Netice'yi ücretsiz keşfet" width="1200" height="240" loading="lazy" decoding="async"></a>
+        </div>
+        <button class="smx-ds-arrow smx-ds-prev" type="button" aria-label="Önceki görsel">&#8249;</button>
+        <button class="smx-ds-arrow smx-ds-next" type="button" aria-label="Sonraki görsel">&#8250;</button>
+        <div class="smx-ds-dots"></div>
+      </div>
+      <div class="smx-ds-body">
+        <div class="smx-ds-head">
+          <img class="smx-ds-logo" src="https://cdn.jsdelivr.net/gh/emrgngr/sepetmix-ios@web-gorseller/footer/logo-neticeoptik.png" alt="" width="48" height="48" loading="lazy">
+          <div><div class="smx-ds-name">Netice</div><a class="smx-ds-url" href="https://www.neticeoptik.com/" target="_blank" rel="noopener">www.neticeoptik.com</a></div>
+        </div>
+        <p class="smx-ds-desc">Optik okuma ve sınav hazırlığı tek uygulamada. Kâğıdı kameraya tutun, sonuç saniyeler içinde hazır.</p>
+        <ul class="smx-ds-list">
+          <li>Ücretsiz, sınırsız optik okuma</li>
+          <li>15.000+ özgün soru</li>
+          <li>345 konuda hap bilgi</li>
+        </ul>
+        <a class="smx-ds-btn" href="https://www.neticeoptik.com/" target="_blank" rel="noopener">Siteyi ziyaret et <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+<script>
+(function(){
+  var SURE=4500; /* otomatik geçiş süresi (ms) */
+  var azHareket=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-smx-slider]').forEach(function(sl){
+    if(sl.dataset.smxReady)return; sl.dataset.smxReady='1';
+    var tr=sl.querySelector('.smx-ds-track'),sl_=tr.children,n=sl_.length,dots=sl.querySelector('.smx-ds-dots'),i=0,t=null;
+    if(n<2){sl.querySelectorAll('.smx-ds-arrow').forEach(function(b){b.style.display='none'});return;}
+    for(var k=0;k<n;k++){(function(k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',(k+1)+'. görsel');b.onclick=function(){git(k);yenile();};dots.appendChild(b);})(k);}
+    function isaretle(){for(var k=0;k<n;k++)dots.children[k].setAttribute('aria-current',k===i?'true':'false');}
+    function git(k){i=(k+n)%n;tr.scrollTo({left:i*tr.clientWidth,behavior:azHareket?'auto':'smooth'});isaretle();}
+    function bas(){if(!azHareket){dur();t=setInterval(function(){git(i+1);},SURE);}}
+    function dur(){if(t){clearInterval(t);t=null;}}
+    function yenile(){dur();bas();}
+    sl.querySelector('.smx-ds-prev').onclick=function(){git(i-1);yenile();};
+    sl.querySelector('.smx-ds-next').onclick=function(){git(i+1);yenile();};
+    var zm;tr.addEventListener('scroll',function(){clearTimeout(zm);zm=setTimeout(function(){var y=Math.round(tr.scrollLeft/tr.clientWidth);if(y!==i){i=y;isaretle();}},80);},{passive:true});
+    sl.addEventListener('mouseenter',dur);sl.addEventListener('mouseleave',bas);
+    sl.addEventListener('focusin',dur);sl.addEventListener('focusout',bas);
+    tr.addEventListener('touchstart',dur,{passive:true});tr.addEventListener('touchend',bas,{passive:true});
+    tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){git(i+1);e.preventDefault();}if(e.key==='ArrowLeft'){git(i-1);e.preventDefault();}});
+    window.addEventListener('resize',function(){tr.scrollLeft=i*tr.clientWidth;});
+    if('IntersectionObserver' in window){new IntersectionObserver(function(es){es[0].isIntersecting?bas():dur();}).observe(sl);}else bas();
+    isaretle();
+  });
+})();
+</script>
+<!-- /SepetMix alt bilgi: Diğer sitelerimiz -->
