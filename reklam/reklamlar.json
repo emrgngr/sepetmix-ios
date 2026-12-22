@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-12-22T22:26:25.000Z",
+  "guncelleme": "2026-12-22T22:35:55.000Z",
   "alanlar": {
     "acilis": {
       "gosterim": "slider",
@@ -69,6 +69,84 @@
     "mesaj": "Yeni sürüm hazır! Video reklamlar artık ekrana tam uyumlu, ses açma kapama ve hata düzeltmeleri sizi bekliyor. Hemen güncelleyin."
   },
   "reklamlar": [
+    {
+      "id": "rmxza8h5k",
+      "ad": "Netice video: Optik form okuma (yatay)",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxza8h5k_mxza8h5k.mp4",
+      "baglanti": "https://www.neticeoptik.com",
+      "oran": "16:9",
+      "alan": "liste_arasi",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxza8h8d",
+      "ad": "Netice video: Öğretmen optik form okutuyor",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxza8h8d_mxza8h5l.mp4",
+      "baglanti": "https://www.neticeoptik.com",
+      "oran": "9:16",
+      "alan": "acilis",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxza8hb6",
+      "ad": "Netice video: Sınav sonucu saniyeler içinde",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxza8hb6_mxza8h5m.mp4",
+      "baglanti": "https://www.neticeoptik.com",
+      "oran": "9:16",
+      "alan": "acilis",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxza8hdz",
+      "ad": "Netice video: Telefon ve bilgisayarda Netice",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxza8hdz_mxza8h5n.mp4",
+      "baglanti": "https://www.neticeoptik.com",
+      "oran": "9:16",
+      "alan": "acilis",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxza8hgs",
+      "ad": "Netice video: Öğretmen örnek kitapçıklar",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxza8hgs_mxza8h5o.mp4",
+      "baglanti": "https://www.neticeoptik.com",
+      "oran": "4:5",
+      "alan": "vitrin",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxza8hjl",
+      "ad": "Netice video: Kağıttan sonuca",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxza8hjl_mxza8h5p.mp4",
+      "baglanti": "https://www.neticeoptik.com",
+      "oran": "4:5",
+      "alan": "hesap",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
     {
       "id": "rmxz9wopg",
       "ad": "Çook Tatlı Hayat: Lezzetli Keşifler",
