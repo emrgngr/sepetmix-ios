@@ -1,6 +1,6 @@
 {
   "surum": 2,
-  "guncelleme": "2026-12-17T10:59:49.193Z",
+  "guncelleme": "2026-12-22T22:26:25.000Z",
   "alanlar": {
     "acilis": {
       "gosterim": "slider",
@@ -58,8 +58,8 @@
     "eposta": ""
   },
   "sunucu": {
-    "proje": "",
-    "anahtar": ""
+    "proje": "sepetmix-reklam",
+    "anahtar": "AIzaSyAs0_z1MB1cHQRLwfEiSsZKAMtc99Hd70U"
   },
   "yeniSurum": {
     "ios": "1.3.4",
@@ -69,6 +69,155 @@
     "mesaj": "Yeni sürüm hazır! Video reklamlar artık ekrana tam uyumlu, ses açma kapama ve hata düzeltmeleri sizi bekliyor. Hemen güncelleyin."
   },
   "reklamlar": [
+    {
+      "id": "rmxz9wopg",
+      "ad": "Çook Tatlı Hayat: Lezzetli Keşifler",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxz9wopg_mxz9wopg.jpg",
+      "baglanti": "https://play.google.com/store/apps/details?id=co.median.android.yeexkkp",
+      "alan": "acilis",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxz9wos5",
+      "ad": "Netice Kolluk: Görev İçin Her Şey",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxz9wos5_mxz9woph.jpg",
+      "baglanti": "https://www.neticeoptik.com",
+      "alan": "acilis",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxz9wouu",
+      "ad": "Netice ile Hızlı Optik Değerlendirme",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxz9wouu_mxz9wopi.jpg",
+      "baglanti": "https://www.neticeoptik.com",
+      "alan": "acilis",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxz9woxj",
+      "ad": "Netice Optik: Hızlı, Kolay, Güvenilir",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxz9woxj_mxz9wopj.jpg",
+      "baglanti": "https://www.neticeoptik.com",
+      "alan": "ana_ici",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxz9wp08",
+      "ad": "Netice Sınav: Hedefine Ulaş",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxz9wp08_mxz9wopk.jpg",
+      "baglanti": "https://www.neticeoptik.com",
+      "alan": "liste_arasi",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxz9wp2x",
+      "ad": "Netice Kolluk: Görevin İçin Tek Yer",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxz9wp2x_mxz9wopl.jpg",
+      "baglanti": "https://www.neticeoptik.com",
+      "alan": "ana_ici",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxz9wp5m",
+      "ad": "Çook Tatlı Hayat Akıllı Yaşam Merkezi",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxz9wp5m_mxz9wopm.jpg",
+      "baglanti": "https://play.google.com/store/apps/details?id=co.median.android.yeexkkp",
+      "alan": "liste_arasi",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxz9wp8b",
+      "ad": "Netice Optik ile Hızlı Sınıf Analizi",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxz9wp8b_mxz9wopn.jpg",
+      "baglanti": "https://www.neticeoptik.com",
+      "oran": "16:9",
+      "alan": "urun_ici",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxz9wpb0",
+      "ad": "Çook Tatlı Hayat Uygulamasıyla Lezzetli Keşifler",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxz9wpb0_mxz9wopo.jpg",
+      "baglanti": "https://www.cooktatlihayat.com",
+      "oran": "16:9",
+      "alan": "vitrin",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxz9wpdp",
+      "ad": "Netice Sınav: Başarıya Giden Yol",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxz9wpdp_mxz9wopp.jpg",
+      "baglanti": "https://www.neticeoptik.com",
+      "oran": "16:9",
+      "alan": "hesap",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxz9wpge",
+      "ad": "Netice Kolluk: Görev İçin Tek Platform",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxz9wpge_mxz9wopq.jpg",
+      "baglanti": "https://www.neticeoptik.com",
+      "oran": "16:9",
+      "alan": "urun_ici",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
+    {
+      "id": "rmxz9wpj3",
+      "ad": "NETİCE SINAV: Hedefine Ulaş",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxz9wpj3_mxz9wopr.jpg",
+      "baglanti": "https://www.neticeoptik.com",
+      "oran": "16:9",
+      "alan": "vitrin",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "siklik": "gunde_bir"
+    },
     {
       "id": "rmxrg0tfo",
       "ad": "",
@@ -143,7 +292,7 @@
       "id": "rmxmexz0o",
       "ad": "",
       "dosya": "https://raw.githubusercontent.com/emrgngr/sepetmix-ios/reklamlar/reklam/medya/rmxmexz0o_mxmf0nir.jpeg",
-      "baglanti": "https://play.google.com/store/apps1/details?id=co.median.android.yeexkkp",
+      "baglanti": "https://play.google.com/store/apps/details?id=co.median.android.yeexkkp",
       "alan": "alt",
       "sayfalar": [
         "hepsi"
