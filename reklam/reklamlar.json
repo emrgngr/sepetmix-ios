@@ -1,6 +1,6 @@
 {
  "surum": 2,
- "guncelleme": "2027-01-01T15:47:51.483Z",
+ "guncelleme": "2027-01-01T15:51:22.089Z",
  "alanlar": {
   "acilis": {
    "gosterim": "slider",
@@ -69,54 +69,6 @@
   "mesaj": "Yeni sürüm hazır! Video reklamlar artık ekrana tam uyumlu, ses açma kapama ve hata düzeltmeleri sizi bekliyor. Hemen güncelleyin."
  },
  "reklamlar": [
-  {
-   "id": "ommyd5g3wd2epv",
-   "ad": "Netice Sınav_ Hedefine Ulaş-3",
-   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5g3wd2e_myd5kfll_2x1_0.jpg",
-   "baglanti": "https://www.neticeoptik.com/netice-sinav",
-   "alan": "vitrin",
-   "sayfalar": [
-    "hepsi"
-   ],
-   "aktif": true,
-   "siklik": "gunde_bir"
-  },
-  {
-   "id": "ommyd5g3wd2epi",
-   "ad": "Netice Sınav_ Hedefine Ulaş-3",
-   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5g3wd2e_myd5kfll_3x1_0.jpg",
-   "baglanti": "https://www.neticeoptik.com/netice-sinav",
-   "alan": "ana_ici",
-   "sayfalar": [
-    "hepsi"
-   ],
-   "aktif": true,
-   "siklik": "gunde_bir"
-  },
-  {
-   "id": "ommyd5g3wd2epr",
-   "ad": "Netice Sınav_ Hedefine Ulaş-3",
-   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5g3wd2e_myd5kfll_3x1_0.jpg",
-   "baglanti": "https://www.neticeoptik.com/netice-sinav",
-   "alan": "liste_arasi",
-   "sayfalar": [
-    "hepsi"
-   ],
-   "aktif": true,
-   "siklik": "gunde_bir"
-  },
-  {
-   "id": "ommyd5g3wd2epp",
-   "ad": "Netice Sınav_ Hedefine Ulaş-3",
-   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5g3wd2e_myd5kfll_12x5_0.jpg",
-   "baglanti": "https://www.neticeoptik.com/netice-sinav",
-   "alan": "urun_ici",
-   "sayfalar": [
-    "hepsi"
-   ],
-   "aktif": true,
-   "siklik": "gunde_bir"
-  },
   {
    "id": "ommyd5moq5dypv",
    "ad": "Netice Sınav_ Hedefine Ulaş-3",
