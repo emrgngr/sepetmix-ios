@@ -1,6 +1,6 @@
 {
  "surum": 2,
- "guncelleme": "2027-01-01T15:38:14.140Z",
+ "guncelleme": "2027-01-01T15:47:51.483Z",
  "alanlar": {
   "acilis": {
    "gosterim": "slider",
@@ -158,6 +158,54 @@
    "ad": "Netice Sınav_ Hedefine Ulaş-3",
    "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5moq5dy_myd5pmwe_12x5_0.jpg",
    "baglanti": "https://www.neticeoptik.com/netice-sinav",
+   "alan": "urun_ici",
+   "sayfalar": [
+    "hepsi"
+   ],
+   "aktif": true,
+   "siklik": "gunde_bir"
+  },
+  {
+   "id": "ommyd5sovis2pv",
+   "ad": "Çook Tatlı Hayat_ Lezzetli Keşifler-3",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5sovis2_myd61xjr_2x1_0.jpg",
+   "baglanti": "https://play.google.com/store/apps/details?id=co.median.android.yeexkkp",
+   "alan": "vitrin",
+   "sayfalar": [
+    "hepsi"
+   ],
+   "aktif": true,
+   "siklik": "gunde_bir"
+  },
+  {
+   "id": "ommyd5sovis2pi",
+   "ad": "Çook Tatlı Hayat_ Lezzetli Keşifler-3",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5sovis2_myd61xjr_3x1_0.jpg",
+   "baglanti": "https://play.google.com/store/apps/details?id=co.median.android.yeexkkp",
+   "alan": "ana_ici",
+   "sayfalar": [
+    "hepsi"
+   ],
+   "aktif": true,
+   "siklik": "gunde_bir"
+  },
+  {
+   "id": "ommyd5sovis2pr",
+   "ad": "Çook Tatlı Hayat_ Lezzetli Keşifler-3",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5sovis2_myd61xjr_3x1_0.jpg",
+   "baglanti": "https://play.google.com/store/apps/details?id=co.median.android.yeexkkp",
+   "alan": "liste_arasi",
+   "sayfalar": [
+    "hepsi"
+   ],
+   "aktif": true,
+   "siklik": "gunde_bir"
+  },
+  {
+   "id": "ommyd5sovis2pp",
+   "ad": "Çook Tatlı Hayat_ Lezzetli Keşifler-3",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5sovis2_myd61xjr_12x5_0.jpg",
+   "baglanti": "https://play.google.com/store/apps/details?id=co.median.android.yeexkkp",
    "alan": "urun_ici",
    "sayfalar": [
     "hepsi"
