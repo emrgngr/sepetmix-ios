@@ -1,6 +1,6 @@
 {
  "surum": 2,
- "guncelleme": "2027-01-01T15:34:31.552Z",
+ "guncelleme": "2027-01-01T15:38:14.140Z",
  "alanlar": {
   "acilis": {
    "gosterim": "slider",
@@ -109,6 +109,54 @@
    "id": "ommyd5g3wd2epp",
    "ad": "Netice Sınav_ Hedefine Ulaş-3",
    "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5g3wd2e_myd5kfll_12x5_0.jpg",
+   "baglanti": "https://www.neticeoptik.com/netice-sinav",
+   "alan": "urun_ici",
+   "sayfalar": [
+    "hepsi"
+   ],
+   "aktif": true,
+   "siklik": "gunde_bir"
+  },
+  {
+   "id": "ommyd5moq5dypv",
+   "ad": "Netice Sınav_ Hedefine Ulaş-3",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5moq5dy_myd5pmwe_2x1_0.jpg",
+   "baglanti": "https://www.neticeoptik.com/netice-sinav",
+   "alan": "vitrin",
+   "sayfalar": [
+    "hepsi"
+   ],
+   "aktif": true,
+   "siklik": "gunde_bir"
+  },
+  {
+   "id": "ommyd5moq5dypi",
+   "ad": "Netice Sınav_ Hedefine Ulaş-3",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5moq5dy_myd5pmwe_3x1_0.jpg",
+   "baglanti": "https://www.neticeoptik.com/netice-sinav",
+   "alan": "ana_ici",
+   "sayfalar": [
+    "hepsi"
+   ],
+   "aktif": true,
+   "siklik": "gunde_bir"
+  },
+  {
+   "id": "ommyd5moq5dypr",
+   "ad": "Netice Sınav_ Hedefine Ulaş-3",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5moq5dy_myd5pmwe_3x1_0.jpg",
+   "baglanti": "https://www.neticeoptik.com/netice-sinav",
+   "alan": "liste_arasi",
+   "sayfalar": [
+    "hepsi"
+   ],
+   "aktif": true,
+   "siklik": "gunde_bir"
+  },
+  {
+   "id": "ommyd5moq5dypp",
+   "ad": "Netice Sınav_ Hedefine Ulaş-3",
+   "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/site_merkez/ommyd5moq5dy_myd5pmwe_12x5_0.jpg",
    "baglanti": "https://www.neticeoptik.com/netice-sinav",
    "alan": "urun_ici",
    "sayfalar": [
